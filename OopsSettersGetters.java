@@ -9,8 +9,6 @@ public class OopsSettersGetters
         System.out.println(obj.getName());
         System.out.println(obj.getAge());
 
-
-
     }
 }
 
