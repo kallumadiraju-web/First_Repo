@@ -1,4 +1,4 @@
-package Learning.TestPackage;
+//package Learning.TestPackage;
 
 class A {
     public void show() {
@@ -24,6 +24,16 @@ public class DynamicMethodDispatch
     public static void main(String[] args)
     {
 
-        system.out.println("Inside the Main Method");
+        System.out.println("Inside the Main Method");
+
+        A obj = new B ();
+        obj.show();
+
+       // obj = new C ();
+       // obj.show();
+
+        //obj = new A();
+        //obj.show();
+
     }
 }
