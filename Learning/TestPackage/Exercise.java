@@ -1,3 +1,5 @@
+package Learning.TestPackage;
+
 public class Exercise {
     public static void main(String[] args) {
         // TODO: Print numbers 1 to 5 using for loop
