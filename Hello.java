@@ -1,6 +1,6 @@
-import Learning.*;
+import Learning.TestPackage.*;
 
-class hello {
+public class Hello {
 
     public static void main (String[] args){
         int i = 256;
@@ -15,6 +15,9 @@ class hello {
         byte b1 = 30;
         int result = a * b1;
         System.out.println("reult: "+ result);
+
+        Exercise obj = new Exercise();
+
 
     }
 }
