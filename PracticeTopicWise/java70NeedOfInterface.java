@@ -16,23 +16,40 @@ class developer{
         lap.code();
         }
 }
+//Instead of abstract , we can create interfact , instread os extend we need to use implements
 
-class computer  {
-    public void code(){
+//abstract class computer  {
+//    public abstract void code();
+//
+//}
+//class laptop extends computer {
+//    public void code()
+//        {
+//        System.out.println("Coding in laptop");
+//        }
+//}
+//
+//class desktop extends computer {
+//    public void code()
+//        {
+//        System.out.println("Coding in desktop");
+//        }
+//}
 
-    }
+interface  computer  {
+      void code();
 
 }
-class laptop extends computer {
+class laptop implements computer {
     public void code()
-        {
+    {
         System.out.println("Coding in laptop");
-        }
+    }
 }
 
-class desktop extends computer {
+class desktop implements computer {
     public void code()
-        {
+    {
         System.out.println("Coding in desktop");
-        }
+    }
 }
