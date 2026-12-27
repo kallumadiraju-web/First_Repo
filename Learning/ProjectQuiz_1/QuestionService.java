@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class QuestionService {
 
     Question[] questions = new Question[5];
+    String selection[] = new String[5];
 
     public QuestionService() {
         questions[0] = new Question(1, "size of Int", "2", "6", "4", "8", "4");
@@ -15,6 +16,8 @@ public class QuestionService {
     }
 
     public void playQuiz() {
+        int i = 0 ;
+
         for (Question q : questions) {
             System.out.print(  q.getId() );
             System.out.println( ". " + q.getQuestion() );
@@ -23,6 +26,12 @@ public class QuestionService {
             System.out.println( "C. " + q.getOpt3() );
             System.out.println( "D. " + q.getOpt4() );
             Scanner sc = new Scanner(System.in);
+            selection[i] = sc.nextLine();
+            i++;
+        }
+
+        for (String s: selection){
+            System.out.println(s);
         }
 
     }
