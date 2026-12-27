@@ -1,3 +1,5 @@
+package PracticeTopicWise;
+
 public class java68anonymousInnerClass
 {
     public static void main(String[] args)

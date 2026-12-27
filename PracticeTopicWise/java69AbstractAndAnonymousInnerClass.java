@@ -1,3 +1,5 @@
+package PracticeTopicWise;
+
 public class java69AbstractAndAnonymousInnerClass  {
     public static void main(String[] args) {
         System.out.println("Inside main method of java69AbstractAndAnonymousInnerClass");
