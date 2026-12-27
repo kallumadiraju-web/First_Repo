@@ -1,6 +1,6 @@
+package Learning.ProjectQuiz_1;
 import java.util.Scanner;
 
-package Learning.ProjectQuiz_1;
 public class QuestionService {
 
     Question[] questions = new Question[5];
