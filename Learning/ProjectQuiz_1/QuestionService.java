@@ -14,7 +14,8 @@ public QuestionService(){
 public void displayQuestions()
 
 {
-    System.out.println ("Inside the DisplayQuestion Service");
+    for (Question q: questions){
+    System.out.println ("Inside the DisplayQuestion Service: " + q.getQuestion());
 }
 
 }
