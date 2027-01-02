@@ -4,7 +4,7 @@ public class java74EnumIfSwitch {
     public static void main(String[] args) {
        // System.out.println("Inside main method of java74EnumIfSwitch");
 
-        Status s = Status.Pending;
+        Status s = Status.Success;
 
         if (s == Status.Pending)
             System.out.println("Status is Pending");
@@ -15,6 +15,22 @@ public class java74EnumIfSwitch {
         else
             System.out.println("Status is Success");
 
+        switch(s) {
+            case Pending:
+                System.out.println("Switch Status is Pending");
+                break;
+
+                case Running:
+                    System.out.println("Switch Status is Running");
+                    break;
+
+                    case Failed:
+                        System.out.println("Switch Status is Failed");
+                        break;
+
+                        default:
+                            System.out.println("Switch Status is Success");
+        }
 
 
     }
