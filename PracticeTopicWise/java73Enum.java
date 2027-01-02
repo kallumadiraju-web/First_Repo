@@ -6,7 +6,7 @@ public class java73Enum {
     Status [] ss = Status.values();
 
         for(Status s: ss) {
-            System.out.println(s);
+            System.out.println(s + " " + s.ordinal());
         }
 
     }
